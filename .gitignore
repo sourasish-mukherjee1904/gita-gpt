@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+venv/
+.env.local
+
+# OS
+.DS_Store
+
+# Qdrant local data (if any)
+qdrant_storage/
+
+# Logs
+*.log
